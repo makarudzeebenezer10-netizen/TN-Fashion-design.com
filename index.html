@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TN: Fashion Design</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            color: #333333;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header {
+            background: #000000;
+            color: #ffffff;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        header h1 {
+            font-size: 36px;
+            letter-spacing: 4px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+            font-style: italic;
+        }
+
+        /* GALLERY */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 40px 30px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 380px;
+            object-fit: cover;
+            border-radius: 10px;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.03);
+        }
+
+        /* ABOUT SECTION */
+        .about {
+            text-align: center;
+            padding: 50px 25px;
+            background: #f5f5f5;
+        }
+
+        .about h2 {
+            font-size: 30px;
+            margin-bottom: 20px;
+            color: #000000;
+        }
+
+        .about p {
+            max-width: 800px;
+            margin: 0 auto 20px;
+            font-size: 17px;
+        }
+
+        .tagline {
+            font-size: 19px;
+            font-weight: bold;
+            color: #000000;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #000000;
+            color: #ffffff;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        .contact h3 {
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        .contact h4 {
+            margin-top: 20px;
+            margin-bottom: 8px;
+            font-size: 18px;
+        }
+
+        .contact p {
+            margin: 8px 0;
+        }
+
+        .contact a {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        .contact a:hover {
+            opacity: 0.7;
+        }
+
+        address {
+            font-style: normal;
+            line-height: 1.6;
+        }
+
+        .copyright {
+            margin-top: 25px;
+            padding-top: 20px;
+            border-top: 1px solid #555555;
+            font-size: 14px;
+        }
+
+        /* MOBILE */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 27px;
+                letter-spacing: 2px;
+            }
+
+            header p {
+                font-size: 16px;
+            }
+
+            .gallery {
+                padding: 25px 15px;
+                gap: 15px;
+            }
+
+            .gallery img {
+                height: 350px;
+            }
+
+            .about {
+                padding: 40px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>TN: FASHION DESIGN</h1>
+        <p>Elegance. Style. You.</p>
+    </header>
+
+
+    <!-- GALLERY -->
+    <section class="gallery">
+
+        <img src="images/photo 1.jpg" alt="TN Fashion Design Dress 1">
+
+        <img src="images/photo 2.jpg" alt="TN Fashion Design Dress 2">
+
+        <img src="images/photo 3.jpg" alt="TN Fashion Design Dress 3">
+
+        <img src="images/photo 4.jpg" alt="TN Fashion Design Dress 4">
+
+        <img src="images/photo 5.jpg" alt="TN Fashion Design Dress 5">
+
+        <img src="images/photo 6.jpg" alt="TN Fashion Design Dress 6">
+
+        <img src="images/photo 7.jpg" alt="TN Fashion Design Dress 7">
+
+        <img src="images/photo 8.jpg" alt="TN Fashion Design Dress 8">
+
+        <img src="images/photo 9.jpg" alt="TN Fashion Design Dress 9">
+
+        <img src="images/photo 10.jpg" alt="TN Fashion Design Dress 10">
+
+        <img src="images/photo 11.jpg" alt="TN Fashion Design Dress 11">
+
+        <img src="images/photo 12.jpg" alt="TN Fashion Design Dress 12">
+        
+
+    </section>
+
+
+    <!-- ABOUT US -->
+    <section class="about">
+
+        <h2>About Us</h2>
+
+        <p>
+            TN: Fashion Design brings elegance to life.
+            We specialize in custom-made wedding gowns,
+            school uniforms, African attire, alterations and repairs,
+            and aprons.
+        </p>
+
+        <p>
+            Every piece is sewn with love, attention to detail,
+            and a perfect fit.
+        </p>
+
+        <p>
+            <strong>"Style that fits you, not the other way around."</strong>
+        </p>
+
+        <p class="tagline">
+            Custom outfits made just for you. Visit us today!
+        </p>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <footer>
+
+        <div class="contact">
+
+            <h3>Contact Us</h3>
+
+            <p>
+                Phone:
+                <a href="tel:+263783028749">
+                    +263 78 302 8749
+                </a>
+            </p>
+
+            <p>
+                WhatsApp:
+                <a href="https://wa.me/263783028749" target="_blank">
+                    Chat on WhatsApp
+                </a>
+            </p>
+
+
+            <h4>Find Us in Rutenga</h4>
+
+            <address>
+                Rutenga Growth Point<br>
+                Mwenezi District<br>
+                Masvingo Province<br>
+                Zimbabwe
+            </address>
+
+            <p>
+                Along A4 Highway, between Beitbridge and Masvingo
+            </p>
+
+
+            <p>
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=-21.2500,30.7333"
+                    target="_blank"
+                >
+                    View on Google Maps
+                </a>
+            </p>
+
+        </div>
+
+
+        <div class="copyright">
+            © 2026 TN: Fashion Design. All Rights Reserved.
+        </div>
+
+    </footer>
+
+</body>
+</html>
